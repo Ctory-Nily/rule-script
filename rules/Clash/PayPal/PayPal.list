@@ -1,7 +1,7 @@
 # 规则名称: PayPal
 # 规则总数量: 248
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 246
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 247
 # DOMAIN-KEYWORD: 1
 # IP-CIDR: 0
 # IP-CIDR6: 0
@@ -10,7 +10,6 @@
 # PROCESS-NAME: 0
 # AND: 0
 
-DOMAIN,venmo.s3.amazonaws.com
 DOMAIN-SUFFIX,account-paypal.info
 DOMAIN-SUFFIX,account-paypal.net
 DOMAIN-SUFFIX,account-paypal.org
@@ -257,4 +256,5 @@ DOMAIN-SUFFIX,xoom.io
 DOMAIN-SUFFIX,xoom.net.cn
 DOMAIN-SUFFIX,xoom.us
 DOMAIN-SUFFIX,xoomcom.com
+DOMAIN-SUFFIX,易付通.cn
 DOMAIN-KEYWORD,paypal
