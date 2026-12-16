@@ -1,5 +1,5 @@
 # 规则名称: Netflix
-# 规则总数量: 1562
+# 规则总数量: 1566
 # DOMAIN: 3
 # DOMAIN-SUFFIX: 30
 # DOMAIN-KEYWORD: 4
@@ -1573,3 +1573,7 @@ payload:
   - IP-CIDR6,2a00:86c0:ff0a::/48,no-resolve
   - IP-CIDR6,2a03:5640::/32,no-resolve
   - PROCESS-NAME,com.netflix.mediaclient
+  - DOMAIN-REGEX,(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com$
+  - DOMAIN-REGEX,(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com$
