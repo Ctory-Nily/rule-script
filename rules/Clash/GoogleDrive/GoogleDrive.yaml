@@ -1,19 +1,13 @@
 # 规则名称: GoogleDrive
-# 规则总数量: 6
-# DOMAIN: 1
-# DOMAIN-SUFFIX: 4
+# 规则总数量: 0
+# DOMAIN: 0
+# DOMAIN-SUFFIX: 0
 # DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-SUFFIX: 0
 # IP-ASN: 0
-# PROCESS-NAME: 1
+# PROCESS-NAME: 0
 # AND: 0
 
 payload:
-  - DOMAIN,www.googleapis.com
-  - DOMAIN-SUFFIX,docs.google.com
-  - DOMAIN-SUFFIX,drive.google.com
-  - DOMAIN-SUFFIX,googledrive.com
-  - DOMAIN-SUFFIX,googleusercontent.com
-  - PROCESS-NAME,BackupandSync

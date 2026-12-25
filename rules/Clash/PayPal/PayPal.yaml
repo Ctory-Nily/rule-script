@@ -1,8 +1,8 @@
 # 规则名称: PayPal
-# 规则总数量: 248
+# 规则总数量: 246
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 247
-# DOMAIN-KEYWORD: 1
+# DOMAIN-SUFFIX: 246
+# DOMAIN-KEYWORD: 0
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-SUFFIX: 0
@@ -121,7 +121,6 @@ payload:
   - DOMAIN-SUFFIX,paypal-marketing.com
   - DOMAIN-SUFFIX,paypal-media.com
   - DOMAIN-SUFFIX,paypal-merchantloyalty.com
-  - DOMAIN-SUFFIX,paypal-mktg.com
   - DOMAIN-SUFFIX,paypal-mobilemoney.com
   - DOMAIN-SUFFIX,paypal-network.org
   - DOMAIN-SUFFIX,paypal-notice.com
@@ -258,4 +257,3 @@ payload:
   - DOMAIN-SUFFIX,xoom.us
   - DOMAIN-SUFFIX,xoomcom.com
   - DOMAIN-SUFFIX,易付通.cn
-  - DOMAIN-KEYWORD,paypal

@@ -6,21 +6,21 @@
 本文件由脚本自动生成
 
 ## 规则统计
-最后同步时间: 2026年12月25日 07:57
+最后同步时间: 2026年12月26日 07:44
 
 各类型规则统计:
 | 类型        | 数量(条) |
 | ----------- | -------- |
-| DOMAIN       | 22       | 
-| DOMAIN-SUFFIX | 63       | 
-| DOMAIN-KEYWORD | 9        | 
+| DOMAIN       | 4        | 
+| DOMAIN-SUFFIX | 28       | 
+| DOMAIN-KEYWORD | 2        | 
 | IP-CIDR      | 0        | 
 | IP-CIDR6     | 0        | 
 | IP-SUFFIX    | 0        | 
-| IP-ASN       | 2        | 
+| IP-ASN       | 0        | 
 | PROCESS-NAME | 1        | 
 | AND          | 0        | 
-| **TOTAL** | **97** | 
+| **TOTAL** | **35** | 
 ## Clash
 
 ### 订阅链接 (每日更新)
