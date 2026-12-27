@@ -1,15 +1,16 @@
 # 规则名称: Microsoft
-# 规则总数量: 669
-# DOMAIN: 0
-# DOMAIN-SUFFIX: 669
-# DOMAIN-KEYWORD: 0
+# 规则总数量: 693
+# DOMAIN: 1
+# DOMAIN-SUFFIX: 686
+# DOMAIN-KEYWORD: 4
 # IP-CIDR: 0
 # IP-CIDR6: 0
 # IP-SUFFIX: 0
 # IP-ASN: 0
-# PROCESS-NAME: 0
+# PROCESS-NAME: 2
 # AND: 0
 
+DOMAIN,vsmarketplacebadge.apphb.com
 DOMAIN-SUFFIX,1drv.com
 DOMAIN-SUFFIX,1drv.ms
 DOMAIN-SUFFIX,21vbc.com
@@ -21,11 +22,13 @@ DOMAIN-SUFFIX,a122.dscg3.akamai.net
 DOMAIN-SUFFIX,a767.dscg3.akamai.net
 DOMAIN-SUFFIX,aadrm.cn
 DOMAIN-SUFFIX,aadrm.com
+DOMAIN-SUFFIX,acompli.com
 DOMAIN-SUFFIX,acompli.net
 DOMAIN-SUFFIX,adaptivecards.io
 DOMAIN-SUFFIX,aggresmart.com
 DOMAIN-SUFFIX,aicscience.com
 DOMAIN-SUFFIX,aka.ms
+DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,ankarazirvesi2018.com
 DOMAIN-SUFFIX,api-extractor.com
 DOMAIN-SUFFIX,apihub-internal.cn
@@ -185,6 +188,7 @@ DOMAIN-SUFFIX,dictate.ms
 DOMAIN-SUFFIX,discoverbing.com
 DOMAIN-SUFFIX,ditu.live.com
 DOMAIN-SUFFIX,docs.com
+DOMAIN-SUFFIX,doom.com
 DOMAIN-SUFFIX,dot.net
 DOMAIN-SUFFIX,dtlgalleryint.cloudapp.net
 DOMAIN-SUFFIX,dwh5.com
@@ -193,11 +197,13 @@ DOMAIN-SUFFIX,dynamics.com
 DOMAIN-SUFFIX,e-msedge.net
 DOMAIN-SUFFIX,edgesuite.net
 DOMAIN-SUFFIX,efproject.net
+DOMAIN-SUFFIX,elderscrolls.com
 DOMAIN-SUFFIX,emoi-cncdn.bing.com
 DOMAIN-SUFFIX,engkoo.com
 DOMAIN-SUFFIX,evoke-windowsservices-tas.msedge
 DOMAIN-SUFFIX,exp-tas.com
 DOMAIN-SUFFIX,explorebing.com
+DOMAIN-SUFFIX,fabric.io
 DOMAIN-SUFFIX,fasttrackreadysupport.com
 DOMAIN-SUFFIX,femalefounderscomp.com
 DOMAIN-SUFFIX,flipwithsurface.com
@@ -261,6 +267,7 @@ DOMAIN-SUFFIX,live.com.au
 DOMAIN-SUFFIX,live.eu
 DOMAIN-SUFFIX,live.net
 DOMAIN-SUFFIX,livefilestore.com
+DOMAIN-SUFFIX,livetileedge.dsx.mp.microsoft.com.edgekey.net
 DOMAIN-SUFFIX,livingyourambition.com
 DOMAIN-SUFFIX,localytics.com
 DOMAIN-SUFFIX,lync.cn
@@ -279,9 +286,11 @@ DOMAIN-SUFFIX,mcchcdn.com
 DOMAIN-SUFFIX,meetfasttrack.com
 DOMAIN-SUFFIX,meetyourdevices.com
 DOMAIN-SUFFIX,mepn.com
+DOMAIN-SUFFIX,mesh.com
 DOMAIN-SUFFIX,mgmt-azure-api.cn
 DOMAIN-SUFFIX,microbit.org
 DOMAIN-SUFFIX,microsoft
+DOMAIN-SUFFIX,microsoft-falcon.io
 DOMAIN-SUFFIX,microsoft-give.com
 DOMAIN-SUFFIX,microsoft-int.com
 DOMAIN-SUFFIX,microsoft-online.cn
@@ -290,6 +299,7 @@ DOMAIN-SUFFIX,microsoft-ppe.com
 DOMAIN-SUFFIX,microsoft-sap-events.com
 DOMAIN-SUFFIX,microsoft-sbs-domains.com
 DOMAIN-SUFFIX,microsoft-smb.cn
+DOMAIN-SUFFIX,microsoft-tst.com
 DOMAIN-SUFFIX,microsoft.az
 DOMAIN-SUFFIX,microsoft.be
 DOMAIN-SUFFIX,microsoft.by
@@ -340,6 +350,7 @@ DOMAIN-SUFFIX,microsoftaffiliates.com
 DOMAIN-SUFFIX,microsoftapp.net
 DOMAIN-SUFFIX,microsoftapps.azurewebsites.net
 DOMAIN-SUFFIX,microsoftazuread-sso.com
+DOMAIN-SUFFIX,microsoftazuresponsorships.com
 DOMAIN-SUFFIX,microsoftazurestatus.cn
 DOMAIN-SUFFIX,microsoftcloud.com
 DOMAIN-SUFFIX,microsoftcloudsummit.com
@@ -388,6 +399,7 @@ DOMAIN-SUFFIX,microsoftonline.cn
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,microsoftpartnercommunity.com
 DOMAIN-SUFFIX,microsoftpartnersolutions.com
+DOMAIN-SUFFIX,microsoftpersonalcontent.com
 DOMAIN-SUFFIX,microsoftreactor.cn
 DOMAIN-SUFFIX,microsoftreactor.com.cn
 DOMAIN-SUFFIX,microsoftreactor.info
@@ -399,6 +411,7 @@ DOMAIN-SUFFIX,microsoftsilverlight.net
 DOMAIN-SUFFIX,microsoftsilverlight.org
 DOMAIN-SUFFIX,microsoftsiteselection.com
 DOMAIN-SUFFIX,microsoftsqlserver.com
+DOMAIN-SUFFIX,microsoftstart.com
 DOMAIN-SUFFIX,microsoftstore.com
 DOMAIN-SUFFIX,microsoftstore.com.cn
 DOMAIN-SUFFIX,microsoftstore.com.hk
@@ -506,7 +519,9 @@ DOMAIN-SUFFIX,office365tw.com
 DOMAIN-SUFFIX,officecdn-microsoft-com.akamaized.net
 DOMAIN-SUFFIX,officedev.cn
 DOMAIN-SUFFIX,officeplus.cn
+DOMAIN-SUFFIX,officeppe.net
 DOMAIN-SUFFIX,officewebapps.cn
+DOMAIN-SUFFIX,omniroot.com
 DOMAIN-SUFFIX,onecollector.cloudapp.aria
 DOMAIN-SUFFIX,onecollector.cloudapp.aria.akadns.net
 DOMAIN-SUFFIX,onedrive.co
@@ -553,6 +568,7 @@ DOMAIN-SUFFIX,projectmurphy.net
 DOMAIN-SUFFIX,projectsangam.com
 DOMAIN-SUFFIX,psg-int-centralus.cloudapp.net
 DOMAIN-SUFFIX,psg-int-eastus.cloudapp.net
+DOMAIN-SUFFIX,public-trust.com
 DOMAIN-SUFFIX,pwabuilder.com
 DOMAIN-SUFFIX,pxt.io
 DOMAIN-SUFFIX,reactorms.com.cn
@@ -583,6 +599,7 @@ DOMAIN-SUFFIX,spoprod-a.akamaihd.net
 DOMAIN-SUFFIX,sprinklesapp.com
 DOMAIN-SUFFIX,sqlserveronlinux.com
 DOMAIN-SUFFIX,staffhub.ms
+DOMAIN-SUFFIX,start.com
 DOMAIN-SUFFIX,statics-marketingsites-eas-ms-com.akamaized.net
 DOMAIN-SUFFIX,statics-marketingsites-eus-ms-com.akamaized.net
 DOMAIN-SUFFIX,statics-marketingsites-neu-ms-com.akamaized.net
@@ -655,6 +672,7 @@ DOMAIN-SUFFIX,winhec.net
 DOMAIN-SUFFIX,winmp.cn
 DOMAIN-SUFFIX,wlxrs.com
 DOMAIN-SUFFIX,working-bing-int.com
+DOMAIN-SUFFIX,wunderlist.com
 DOMAIN-SUFFIX,xamarin.com
 DOMAIN-SUFFIX,xbox.co
 DOMAIN-SUFFIX,xbox.com
@@ -679,3 +697,9 @@ DOMAIN-SUFFIX,xbx.lv
 DOMAIN-SUFFIX,xiaoice.com
 DOMAIN-SUFFIX,yammer.com
 DOMAIN-SUFFIX,yammerusercontent.com
+DOMAIN-KEYWORD,1drv
+DOMAIN-KEYWORD,microsoft
+DOMAIN-KEYWORD,onedrive
+DOMAIN-KEYWORD,skydrive
+PROCESS-NAME,OneDrive
+PROCESS-NAME,OneDriveUpdater
